@@ -1,0 +1,41 @@
+{
+    "ejemplo_json":{
+        "descripcion": "ejemplo de un documento JSON con varios tipos de datos y estructuras anidadas",
+        "datos": {
+            "nombre": "gael cabriales",
+            "edad": "16",
+            "Activo": "true",
+            "hobbies": ["coleccionar, videojuegos, leer"],
+            "direccion": {
+                "calle": "genovevo ayala 625",
+                "cuidad": "escobedo",
+                "pais": "mexico"},
+                "contacto": null
+        },
+        "nota": "este ejemplo muestra como JSON pued presentar diferentes tipos de datos y estructuras complejas"
+        },
+        "ejemplo_documento_mongodb":{
+            "descripcion":"ejemplo de un documento tipico en MONGODB, que BSON internamente",
+            "datos":{
+                "id": "srgf54hd5815g4d3651vb58f",
+                "producto": "smartphone samsumg galaxy s21",
+                "precio": 799.99,
+                "disponible": true,
+                "categorias": ["elecronica","moviles","smartphone"],
+                "espesificaciones": {
+                    "procesador": "exynos 2100",
+                    "ram": "8gb",
+                    "almacenamiento": "12gb",
+                    "pantalla": "6.2 pulgadas",
+                    "bateria": "4000mAH"
+                },
+                "fecha_creacion": "2026-02-17",
+                "reviws":[
+                    {
+                        "usuario": "techlover",
+                        "comentario": "exelente rendimiento y camara"
+                    }
+                ]
+            }
+        }
+    }
